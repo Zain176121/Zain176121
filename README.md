@@ -1,25 +1,24 @@
 ### Hi, I'm Zain 👋
 
-<!-- One or two lines on what you do / what you're into. e.g.: -->
-I'm a software developer working on [what you build]. Currently exploring [areas of interest].
+I'm a Network & Security co-op student building hands-on projects in networking, security, and ML — currently working toward CCNA at Carleton University.
 
-- 💻 [Your current role/title] at [Company or "open to work"]
-- 🎓 [Degree], [School], Class of [Year]
-- 🚀 Open to [the kind of roles you're looking for]
+- 💻 IT Analyst Intern experience (Enel X) · open to co-op/internship work
+- 🎓 B.I.T.: Network Technology, Carleton University (with Algonquin College), Class of 2028
+- 🚀 Open to roles in networking, security, and IT risk
 
 #### Highlights
 
-<!-- Swap these for your real projects. Link each to its repo or a live demo. -->
-- **[Project Name](https://github.com/Zain176121/project-name)** — one line on what it does and why it's interesting
-- **[Project Name](https://github.com/Zain176121/project-name)** — one line on what it does and why it's interesting
+- **[ML Intrusion Detection System](https://zain176121.github.io/#projects)** — neural network detecting botnet traffic on the Bot-IoT dataset at 99.93% accuracy
+- **[Nokia MPLS & VPN Network Lab](https://zain176121.github.io/#projects)** — 5-router VPLS build with OSPF, MP-BGP, and fast reroute
+- **[Secure Messaging App](https://zain176121.github.io/#projects)** — client/server messaging over TCP with RSA-2048 key exchange and AES-256-GCM encryption
 
 #### Tools
 
-<!-- List what you actually use -->
 ![](https://img.shields.io/badge/-Python-black?logo=python)
-![](https://img.shields.io/badge/-JavaScript-black?logo=javascript)
+![](https://img.shields.io/badge/-Linux-black?logo=linux)
 ![](https://img.shields.io/badge/-Git-black?logo=git)
+![](https://img.shields.io/badge/CCNA-in%20progress-2F4B7C)
 
 #### Contact
 
-[Portfolio](https://zain176121.github.io/portfolio-website/) · [Resume](https://github.com/Zain176121/resume) · [Email](mailto:zsyed1761@gmail.com)
+[Portfolio](https://zain176121.github.io/) · [Résumé](https://zain176121.github.io/zain-syed-resume.pdf) · [LinkedIn](https://linkedin.com/in/nizamuddin-syed2) · [Email](mailto:zsyed1761@gmail.com)
